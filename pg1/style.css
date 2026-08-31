@@ -1,0 +1,71 @@
+    body {
+      font-family: sans-serif;
+      background: linear-gradient(to left, #4a8db4, #61b984);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 70vw;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: left;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 8px;
+      width: 500px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-grid {
+      display: grid;
+      padding: 10px;
+      gap: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom:8px;
+      font-size: 14px;
+    }
+
+    input {
+      padding: 8px;
+      border: 2px solid black;
+      border-radius: 4px;
+    }
+
+    .form-gender {
+      grid-column: span 2;
+      margin-top: 10px;
+    }
+
+    .register-btn {
+      grid-column: span 2;
+      margin-top: 15px;
+      padding: 10px;
+
+      border-radius: 4px;
+      background: linear-gradient(to right, #4a8db4, #61b984);
+      color: #fff;
+      font-size: 16px;
+
+
+    }
+
+    .register-btn:hover {
+      color: black;
+      background-color: #fff;
+    }

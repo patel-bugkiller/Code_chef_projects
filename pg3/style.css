@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 40px;
+  background: linear-gradient(to bottom, #ffffff, #b19cd9);
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.hero-img {
+  width: 220px;
+  height: auto;
+}
+
+
+.restaurants {
+  padding: 20px 40px;
+}
+
+.restaurants h2 {
+  color: teal;
+}
+
+.restaurant-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.restaurant-card {
+  width: 180px;
+}
+
+.restaurant-card img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+}
+
+.restaurant-card a {
+  display: block;
+  margin-top: 5px;
+}
+
+.restaurant-card p {
+  margin: 2px 0;
+}
+
+
+.ranking {
+  padding: 20px 40px;
+}
+
+
+.culture {
+  padding: 20px 40px;
+}
+
+
+table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 20px 40px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+
+footer {
+  background: black;
+  color: white;
+  padding: 15px 40px;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+}
